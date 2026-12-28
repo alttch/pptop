@@ -1,7 +1,5 @@
 # ppTOP
 
-Project home: https://pptop.bma.ai/
-
 <img src="https://github.com/alttch/pptop/blob/master/media/logo.png?raw=true" align="right" width="200" /> ppTOP is open, extensible Python injector/profiler/analyzer.
 
 The main idea is to inject a custom code inside Python process (already running
@@ -117,11 +115,6 @@ injected server is terminated.
 If launched with "-g" option, ppTOP will grab stdout/stderr of injected process
 and print it to local console. You can view local console without entering
 console mode, by pressing *Ctrl+O*.
-
-## Documentation
-
-Configuration, troubleshooting, advanced usage, plugin development:
-https://pptop.bma.ai/doc/
 
 ## TODO
 
